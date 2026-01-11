@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  font-family: "Plus Jakarta Sans" !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container{
+  flex: 1;
+}
+
+.navbar{
+  height: 5rem;
+  background-color: #fff;
+}
+
+.fa-compass {
+  color: #fe424d; 
+  font-size: 2rem;
+}
+
+.nav-link{
+  color: #222 !important;
+}
+
+.f-info-links a{
+  text-decoration: none;
+  color: #222;
+}
+.f-info-links a:hover{
+  text-decoration: underline;
+}
+
+.f-info-brand,
+.f-info-links,
+.f-info-socials{
+  width: 100%;
+  vertical-align: middle;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i{
+  font-size: 1.2rem;
+  margin-left: 1rem;
+}
+
+.f-info {
+  margin-top: 20px;
+}
+
+.f-info{
+  text-align: center;
+  display: flex;
+  height: 8rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #ebebeb;
+  align-items: space-evenly;
+}
+
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+
+.card-img-top{
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+
+.card-text p {
+  font-weight: 400;
+}
+
+
+.listing-link{
+  text-decoration: none !important;
+}
+
+/* Card Effect */
+.card-img-overlay{
+  opacity: 0;
+  transition: all ease 0.3s;
+}
+
+.card-img-overlay:hover{
+  opacity: 0.2;
+  background-color: #fff;
+}
+
+/* New Page */
+.add-btn{
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* Edit Page */
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+
+/* show page */
+.show-img{
+  height: 30vh;
+}
+
+.btns {
+  display: flex;
+}
+
+.show-card{
+  padding-left: 0;
+  padding-right: 0;
+}
+
+
+/* Map */
+#map {
+  height: 400px;
+  width: 80vh;
+}
